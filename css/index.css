@@ -30,6 +30,7 @@
   .hero h1 { font-size: 32px; }
   .hero > div:first-child > p { font-size: 16px; }
   .hero-board { min-height: 350px; padding: 24px; }
+
   .chips b { font-size: 20px; padding: 10px 12px; }
   .skills { grid-template-columns: repeat(2,120px); grid-template-rows: repeat(3,64px); gap: 12px; padding: 16px; }
   .skills b { width: 108px; }
