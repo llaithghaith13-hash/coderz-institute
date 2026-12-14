@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>أهلاً سارة، تابعي من حيث توقفتِ</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="wrap between">
+      <div><b class="brand">أكاديمية الويب</b><p>لوحة الطالب</p></div>
+      <input type="search" placeholder="ابحث عن درس أو دورة" aria-label="بحث">
+      <div class="user"><b class="center">س</b><div><b>سارة أحمد</b><p>مسار تطوير الويب</p></div></div>
+    </div>
+  </header>
+  <div class="wrap layout">
+  <aside class="menu">
+    <small>القائمة</small>
+    <nav>
+      <a class="active between" href="#home">نظرة عامة</a>
+      <a class="between" href="#stats">إحصائياتي</a>
+      <a class="between" href="#courses">دوراتي<span class="tag">٥</span></a>
+      <a class="between" href="#dates">المواعيد<span class="tag">٣</span></a>
+    </nav>
+  </aside>
+  <main id="home">
+  <section class="hero between">
+    <div><b>الأسبوع الثالث في مسار تطوير الويب</b>
+      <h1>أهلاً سارة، تابعي من حيث توقفتِ</h1>
+      <p>أنهيتِ ٦٠٪ من دورة Flexbox، وتبقّت ٤ دروس قبل أن تبدئي مرحلة التنسيق في مشروعك.</p>
+    </div>
+    <a class="button" href="#courses">تابعي التعلّم</a>
+  </section>
+  <div class="stats" id="stats">
+  <article><p>دروس مكتملة</p><strong>٢٤</strong><small>٤ دروس هذا الأسبوع</small></article>
+  <article><p>ساعات التعلّم</p><strong>١٨</strong><small>خلال هذا الشهر</small></article>
+  <article><p>أيام متتالية</p><strong>٧</strong><small>أطول سلسلة لكِ</small></article>
+  <article><p>متوسط الاختبارات</p><strong>٨٥٪</strong><small>في آخر ٣ اختبارات</small></article>
+  </div>
+  <div class="between" id="courses"><h2>دوراتي</h2><small>٥ دورات مسجّلة</small></div>
+  <div class="grid">
+  <article class="featured banner">
+    <div class="between"><b class="code">مشروع</b><span class="tag">المرحلة ٢ من ٣</span></div>
+    <h2>مشروع الصفحة الشخصية</h2>
+    <p>اجمعي ما تعلّمته في صفحة واحدة. شريط تنقّل، وبطاقات لأعمالك، ووضوح يجعلها تعمل على كل الشاشات.</p>
+    <ol id="steps">
+      <li><span class="center">✓</span>تخطيط أقسام الصفحة على الورق</li>
+      <li><span class="center">✓</span>بناء الهيكل باستخدام HTML</li>
+      <li><span class="center">٣</span>التنسيق والتجاوب باستخدام Flexbox وGrid</li>
+    </ol>
+    <div class="bar"><div class="w65"></div></div>
+    <div class="between meta">مرحلتان من ٣<span>٦٥٪</span></div>
+    <a class="button" href="#steps">متابعة المشروع</a>
+  </article>
+  <article>
+    <div class="between"><b class="code">HTML</b><span class="tag complete">مكتملة</span></div>
+    <h3>بناء صفحات الويب</h3>
+    <p>العناوين والفقرات والروابط والصور والنماذج.</p>
+    <div class="bar"><div class="w100"></div></div>
+    <div class="between meta">٨ من ٨ دروس<span>١٠٠٪</span></div>
+  </article>
+  <article>
+    <div class="between"><b class="code">CSS</b><span class="tag">قيد التعلّم</span></div>
+    <h3>تنسيق الصفحة</h3>
+    <p>الألوان والخطوط والمسافات ونموذج الصندوق.</p>
+    <div class="bar"><div class="w80"></div></div>
+    <div class="between meta">٨ من ١٠ دروس<span>٨٠٪</span></div>
+  </article>
+  <article>
+    <div class="between"><b class="code">Flex</b><span class="tag">قيد التعلّم</span></div>
+    <h3>ترتيب العناصر</h3>
+    <p>المحاذاة والتوزيع والالتفاف داخل صف أو عمود.</p>
+    <div class="bar"><div class="w60"></div></div>
+    <div class="between meta">٦ من ١٠ دروس<span>٦٠٪</span></div>
+  </article>
+  <article>
+    <div class="between"><b class="code">Grid</b><span class="tag">بدأت حديثًا</span></div>
+    <h3>الصفوف والأعمدة</h3>
+    <p>شبكات البطاقات والمناطق المسماة والتجاوب.</p>
+    <div class="bar"><div class="w30"></div></div>
+    <div class="between meta">٣ من ١٠ دروس<span>٣٠٪</span></div>
+  </article>
+  <article class="center add"><b class="center">+</b><h3>أضيفي دورة جديدة</h3><small>دورتا JavaScript وGit بانتظارك</small></article>
+  </div>
+  </main>
+  <aside id="dates"><h2>المواعيد القادمة</h2>
+  <div class="date"><span class="center">١٣<br>ديسمبر</span><div><b>تسليم تطبيق Grid</b><p>الأحد، ١١:٥٩ مساءً</p></div></div>
+  <div class="date"><span class="center">١٥<br>ديسمبر</span><div><b>اختبار Flexbox القصير</b><p>الثلاثاء، ٦:٠٠ مساءً</p></div></div>
+  <div class="date"><span class="center">١٧<br>ديسمبر</span><div><b>مراجعة المشروع مع المدرّب</b><p>الخميس، ٥:٣٠ مساءً</p></div></div>
+  </aside>
+  </div>
+  <footer><div class="wrap between">أكاديمية الويب — لوحة الطالب<span>بيانات تجريبية لأغراض التدريب</span></div></footer>
+</body>
+</html>
