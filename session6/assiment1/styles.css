@@ -1,0 +1,5 @@
+:root { --brand: #12546c; }
+h1, h2 { color: var(--brand); }
+.course-card { background: #f5f8fa; padding: 16px; margin: 12px; }
+[data-status="open"] .status { background: #c8f7d6; }
+[data-status="full"] .status { background: #ddd; }
