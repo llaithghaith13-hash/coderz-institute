@@ -11,6 +11,27 @@
     <a href="schedule.html">المواعيد</a>
     <a href="enquiry.html">الاستفسار</a>
   </nav>
-  <h1>الاستفسار</h1>
+  <h1>استفسر عن كورس</h1>
+  <form>
+    <p><label for="name">الاسم الكامل</label>
+    <input id="name" name="name" type="text" placeholder="ليث غيث" autocomplete="name"></p>
+    <p><label for="email">البريد الإلكتروني</label>
+    <input id="email" name="email" type="email"></p>
+    <p><label for="phone">رقم الهاتف</label>
+    <input id="phone" name="phone" type="tel"></p>
+    <p><label for="course">الكورس</label>
+    <select id="course" name="course">
+      <option value="">اختر كورسًا</option>
+      <option value="content">HTML Content</option>
+      <option value="forms">HTML Forms</option>
+    </select></p>
+    <p><label for="seats">عدد المقاعد</label>
+    <input type="number" id="seats" name="seats" value="1" min="1"></p>
+    <p><label for="date">التاريخ المفضل</label>
+    <input type="date" id="date" name="date"></p>
+    <p><label for="message">نص الاستفسار</label>
+    <textarea id="message" name="message" rows="4"></textarea></p>
+    <button type="submit">إرسال الاستفسار</button>
+  </form>
 </body>
 </html>
